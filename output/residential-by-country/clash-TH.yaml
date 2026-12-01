@@ -4,32 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 172.67.153.64
-  port: 2053
+- name: 🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe
+  server: 188.114.97.1
+  port: 443
   udp: true
   type: vless
-  uuid: cc05513b-39fb-2d7c-4adb-9235906eedb8
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
   tls: true
-  servername: demsnp.welnax.ir
+  servername: orc.a56.me
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /d0420e4972
+    path: /cdnws
     headers:
-      Host: demsnp.welnax.ir
+      Host: orc.a56.me
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🌐 其他地区 (Other) 01 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🌐 其他地区 (Other) 01 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
